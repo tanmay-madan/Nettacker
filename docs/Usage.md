@@ -316,7 +316,7 @@ http://owasp.org
 https://owasp.org
 ```
 
-- Targets can be read from a list by using the `-l` or `--target-list` command or you can split them with a comma if you don't want to use a text list.
+- Targets can be read from a list by using the `-l` or `--targets-list` command or you can split them with a comma if you don't want to use a text list.
 
 ```
 python nettacker.py -i 192.168.1.1,192.168.1.2-192.168.1.10,127.0.0.1,owasp.org,192.168.2.1/24 -m port_scan -g 20-100 -t 10
