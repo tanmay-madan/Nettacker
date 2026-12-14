@@ -8,7 +8,7 @@
 - [Database](#database)
   - [SQLite configuration](#sqlite-configuration)
   - [MySQL configuration](#mysql-configuration)
-- [Maltego Transforms](#maltego-transforms)
+  - [Postgres Configuration](#postgres-configuration)
 
 By using the `--help`/`-h` switch you can read the help menu in the CLI:
 `python3 nettacker.py --help`
