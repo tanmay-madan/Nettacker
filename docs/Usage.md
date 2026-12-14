@@ -620,23 +620,20 @@ def nettacker_api_config():
 
 ```
   --start-api           start the API service
-  --api-host API_HOST   API host address
+  --api-host API_HOSTNAME
+                        API host address
   --api-port API_PORT   API port number
   --api-debug-mode      API debug mode
   --api-access-key API_ACCESS_KEY
                         API access key
-  --api-client-white-list
-                        just allow white list hosts to connect to the API
-  --api-client-white-list-ips API_CLIENT_WHITE_LIST_IPS
+  --api-client-whitelisted-ips API_CLIENT_WHITELISTED_IPS
                         define white list hosts, separate with , (examples:
                         127.0.0.1, 192.168.0.1/24, 10.0.0.1-10.0.0.255)
-  --api-access-log      generate API access log
-  --api-access-log-filename API_ACCESS_LOG_FILENAME
+  --api-access-log API_ACCESS_LOG
                         API access log filename
   --api-cert API_CERT   API CERTIFICATE
   --api-cert-key API_CERT_KEY
                         API CERTIFICATE Key
-
 ```
 
 ## API Examples
@@ -644,14 +641,11 @@ def nettacker_api_config():
 ```
 python nettacker.py --start-api --api-cert ~/cert.crt --api-cert-key ~/key.pem
 python nettacker.py --start-api --api-access-key mysecretkey
-python nettacker.py --start-api --api-client-white-list
-python nettacker.py --start-api --api-client-white-list --api-client-white-list-ips 127.0.0.1,192.168.0.1/24,10.0.0.1-10.0.0.255
-python nettacker.py --start-api --api-access-log
-python nettacker.py --start-api --api-access-log --api-access-log-filename log.txt
-python nettacker.py --start-api --api-access-key mysecretkey --api-client-white-list --api-access-log
-python nettacker.py --start-api --api-access-key mysecretkey --api-client-white-list --api-access-log
+python nettacker.py --start-api --api-client-whitelisted-ips 127.0.0.1,192.168.0.1/24,10.0.0.1-10.0.0.255
+python nettacker.py --start-api --api-access-log log.txt
+python nettacker.py --start-api --api-access-key mysecretkey --api-client-whitelisted-ips 127.0.0.1 --api-access-log log.txt
 python nettacker.py --start-api --api-access-key mysecretkey --api-host 192.168.1.2 --api-port 80
-python nettacker.py --start-api --api-access-log --api-port 8080 --api-debug-mode
+python nettacker.py --start-api --api-access-log log.txt --api-port 8080 --api-debug-mode
 ```
 
 - For further information on how to use the RESTful API please visit the [API page](https://github.com/zdresearch/OWASP-Nettacker/wiki/API).
